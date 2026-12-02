@@ -27,3 +27,11 @@ img {
   display: block;
   margin: 0 auto;
 }
+footer {
+  margin-top: 24px;
+  padding-top: 12px;
+  border-top: 2px solid black;
+  text-align: center;
+}
+footer p { font-size: 14px; letter-spacing: 0; }
+
